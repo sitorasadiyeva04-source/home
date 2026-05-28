@@ -1,0 +1,241 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Public Sans', sans-serif;
+    background-color: #f4f7f6;
+    color: #36536b;
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+.wrapper {
+    width: 100%;
+    max-width: 1440px;
+    background-color: #f4f7f6;
+    position: relative;
+    overflow: hidden;
+}
+
+/* НАВИГАЦИЯ (ШАПКА) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 165px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #36536b;
+    text-decoration: none;
+    letter-spacing: -0.5px;
+}
+
+.nav-box {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    justify-content: space-between;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #36536b;
+    font-weight: 700;
+    opacity: 0.7;
+    font-size: 15px;
+}
+
+/* РОЗОВАЯ КНОПКА */
+.schedule-btn {
+    background-color: #ba4270;
+    color: #ffffff;
+    padding: 15px 32px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    box-shadow: 0 10px 20px rgba(186, 66, 112, 0.2);
+    transition: opacity 0.2s ease;
+}
+
+.schedule-btn:hover {
+    opacity: 0.9;
+}
+
+/* ГЛАВНЫЙ КОНТЕНТ — ИСПРАВЛЕНО ВЫРАВНИВАНИЕ */
+.main-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; /* Подтягивает телефон вверх на один уровень с текстом */
+    padding: 50px 165px 80px 165px;
+    gap: 60px;
+}
+
+/* ЛЕВАЯ ЧАСТЬ С ТЕКСТОМ И КОДОМ */
+.content-left {
+    flex: 1;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-title {
+    font-size: 56px;
+    line-height: 1.1;
+    color: #36536b;
+    font-weight: 700;
+    margin-bottom: 70px;
+    letter-spacing: -0.5px;
+}
+
+/* Блок интеграции кода и текста */
+.features-split {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.code-window {
+    background-color: #1b2632;
+    border-radius: 8px;
+    padding: 35px 25px;
+    width: 445px;
+    box-shadow: 0px 50px 50px rgba(54, 83, 107, 0.2);
+    position: relative;
+}
+
+.code-window::before {
+    content: '● ● ●';
+    position: absolute;
+    top: 12px;
+    left: 20px;
+    color: #ba4270;
+    font-size: 10px;
+    letter-spacing: 2px;
+    opacity: 0.6;
+}
+
+.code-text {
+    color: #f4f7f6;
+    font-family: monospace;
+    font-size: 13px;
+    line-height: 22px;
+    opacity: 0.85;
+    margin-top: 5px;
+}
+
+.info-block {
+    max-width: 445px;
+    padding-top: 10px;
+}
+
+.info-block h3 {
+    font-size: 36px;
+    color: #36536b;
+    margin-bottom: 24px;
+    font-weight: 700;
+}
+
+.info-block p {
+    font-size: 15px;
+    line-height: 28px;
+    color: #6c8294;
+}
+
+/* ПРАВАЯ ЧАСТЬ С ТЕКСТУРНЫМ ТЕЛЕФОНОМ */
+.phone-container {
+    flex-shrink: 0;
+    width: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -20px; /* Слегка приподнимает телефон как в дизайне */
+}
+
+.phone-image {
+    width: 100%;
+    height: auto;
+    filter: drop-shadow(0px 40px 60px rgba(54, 83, 107, 0.3));
+}
+
+/* СЕКЦИЯ С ТРЕМЯ ИКОНКАМИ */
+.services-section {
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 165px;
+    background-color: #f4f7f6;
+    gap: 30px;
+}
+
+.service-item {
+    text-align: center;
+    flex: 1;
+}
+
+.circle-icon {
+    width: 88px;
+    height: 88px;
+    background-color: #36536b;
+    border-radius: 50%;
+    margin: 0 auto 30px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 20px rgba(54, 83, 107, 0.15);
+}
+
+.circle-icon span {
+    color: #ffffff;
+    font-size: 32px;
+}
+
+.service-item h4 {
+    font-size: 18px;
+    color: #36536b;
+    font-weight: 700;
+}
+
+/* ИКОНКИ СОЦСЕТЕЙ */
+.footer-socials {
+    display: flex;
+    gap: 24px;
+}
+
+/* ПОДВАЛ (ФУТЕР) */
+.footer-bg {
+    background-color: #1b2632;
+    padding: 35px 165px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.footer-bg .logo {
+    color: #ffffff;
+}
+
+.footer-bg .menu a {
+    color: #ffffff;
+    opacity: 0.7;
+}
+
+.social-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 22px;
+    opacity: 0.8;
+}
